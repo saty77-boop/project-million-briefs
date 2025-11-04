@@ -1,0 +1,51 @@
+{
+  "version": "2.0",
+  "as_of": "ISO-8601 timestamp string (with timezone)",
+  "market_mood": {
+    "status": "riskon | neutral | riskoff",
+    "note": "one-line context string"
+  },
+  "account": {
+    "equity_usd": "number",
+    "risk_pct": "number (percent)",
+    "max_positions": "integer"
+  },
+  "tickets": [
+    {
+      "ticker": "string (e.g., NVDA)",
+      "action": "BUY | SELL",
+      "type": "LIMIT | MARKET",
+      "limit": "number (if LIMIT)",
+      "stop": "number (required)",
+      "target": "number",
+      "entry_low": "number",
+      "entry_high": "number",
+      "atr": "number",
+      "notes": "string"
+    }
+  ],
+  "alerts": [
+    {
+      "ticker": "string",
+      "action": "EXIT | REDUCE | RAISE_STOP",
+      "price": "number or null",
+      "note": "string"
+    }
+  ],
+  "open_positions": [
+    {
+      "ticker": "string",
+      "entry": "number",
+      "stop": "number",
+      "shares": "integer",
+      "last": "number",
+      "unrealized_pnl": "number"
+    }
+  ],
+  "equity_curve": [
+    {
+      "date": "YYYY-MM-DD",
+      "equity": "number"
+    }
+  ]
+}

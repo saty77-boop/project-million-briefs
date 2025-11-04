@@ -1,0 +1,113 @@
+{
+  "version": "2.0",
+  "as_of": "2025-11-04T05:30:00+08:00",
+  "market_mood": {
+    "status": "neutral",
+    "note": "Breadth stable; VIX ~15-16"
+  },
+  "account": {
+    "equity_usd": 15000,
+    "risk_pct": 1.0,
+    "max_positions": 8
+  },
+  "tickets": [
+    {
+      "ticker": "NVDA",
+      "action": "BUY",
+      "type": "LIMIT",
+      "limit": 131.5,
+      "stop": 126.9,
+      "target": 143.0,
+      "entry_low": 131.2,
+      "entry_high": 131.6,
+      "atr": 3.1,
+      "notes": "AI demand; volume breakout >1.8x"
+    },
+    {
+      "ticker": "SMH",
+      "action": "BUY",
+      "type": "LIMIT",
+      "limit": 271.0,
+      "stop": 262.5,
+      "target": 290.0,
+      "entry_low": 270.5,
+      "entry_high": 271.2,
+      "atr": 2.8,
+      "notes": "Semis leadership; RS at highs"
+    },
+    {
+      "ticker": "PANW",
+      "action": "BUY",
+      "type": "LIMIT",
+      "limit": 305.0,
+      "stop": 293.5,
+      "target": 330.0,
+      "entry_low": 304.5,
+      "entry_high": 305.5,
+      "atr": 4.2,
+      "notes": "Cybersecurity spend strength"
+    }
+  ],
+  "alerts": [
+    {
+      "ticker": "AAPL",
+      "action": "RAISE_STOP",
+      "price": null,
+      "note": "Trail to 2xATR below recent close"
+    },
+    {
+      "ticker": "MSFT",
+      "action": "REDUCE",
+      "price": 406.2,
+      "note": "Distribution cluster; trim 1/3"
+    }
+  ],
+  "open_positions": [
+    {
+      "ticker": "AAPL",
+      "entry": 193.2,
+      "stop": 186.9,
+      "shares": 40,
+      "last": 205.1,
+      "unrealized_pnl": 476.0
+    },
+    {
+      "ticker": "MSFT",
+      "entry": 396.5,
+      "stop": 385.0,
+      "shares": 20,
+      "last": 406.2,
+      "unrealized_pnl": 194.0
+    }
+  ],
+  "equity_curve": [
+    {
+      "date": "2025-10-28",
+      "equity": 15000
+    },
+    {
+      "date": "2025-10-29",
+      "equity": 15120
+    },
+    {
+      "date": "2025-10-30",
+      "equity": 15010
+    },
+    {
+      "date": "2025-10-31",
+      "equity": 15240
+    },
+    {
+      "date": "2025-11-01",
+      "equity": 15300
+    },
+    {
+      "date": "2025-11-02",
+      "equity": 15260
+    },
+    {
+      "date": "2025-11-03",
+      "equity": 15400
+    }
+  ]
+}
